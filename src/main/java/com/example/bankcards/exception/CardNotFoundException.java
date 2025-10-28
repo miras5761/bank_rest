@@ -1,0 +1,12 @@
+package com.example.bankcards.exception;
+
+public class CardNotFoundException extends RuntimeException{
+
+    public CardNotFoundException(String message) {
+        super(message);
+    }
+
+    public CardNotFoundException() {
+        super("Card not found with this id!");
+    }
+}
